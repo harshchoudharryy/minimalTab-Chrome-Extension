@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>New Tab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Greeting -->
+    <div class="greeting" id="greeting">😊 Good Day</div>
+
+    <!-- Clock -->
+    <div class="clock" id="clock">00:00:00</div>
+
+    <!-- Date -->
+    <div class="date" id="date">Monday, 1 January</div>
+
+    <!-- Search Bar -->
+    <form class="search-box" action="https://www.google.com/search" method="GET">
+      <input type="text" name="q" placeholder="Search Google..." autofocus />
+      <button type="submit">🔍</button>
+    </form>
+
+    <!-- Shortcuts (EMPTY, JS will fill this) -->
+    <div class="shortcuts" id="shortcuts">
+      <div class="shortcut add-shortcut" id="addShortcut">
+        <span>＋</span>
+        <small>Add</small>
+      </div>
+    </div>
+
+    <!-- Settings Button -->
+    <div class="settings-btn" id="openSettings">⚙️</div>
+
+    <!-- Settings Modal -->
+<div class="settings-modal" id="settingsModal">
+  <div class="settings-content">
+    <h2>Settings</h2>
+
+    <!-- Theme toggle -->
+    <div class="setting-item">
+      <span>Day Mode</span>
+      <label class="switch">
+        <input type="checkbox" id="themeToggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <hr>
+
+    <!-- Background upload -->
+    <div class="setting-group">
+      <label class="label">Upload Background</label>
+      <input type="file" id="bgUpload" accept="image/*">
+    </div>
+
+    <!-- Background URL -->
+    <div class="setting-group">
+      <label class="label">Background Image URL</label>
+      <input type="text" id="bgUrlInput" placeholder="https://example.com/image.jpg">
+      <button id="applyBgUrl">Apply</button>
+    </div>
+
+    <button class="close-btn" id="closeSettings">Close</button>
+  </div>
+</div>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
